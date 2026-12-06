@@ -33,7 +33,7 @@
         "friends-of-phpspec/phpspec-code-coverage": "^7",
         "infection/infection": ">= 0.28",
         "infection/phpspec-adapter": "^0.3",
-        "phpspec/phpspec": "^8",
+        "phpspec/phpspec": "^9",
         "phpstan/phpstan-strict-rules": "^2.0"
     },
     "autoload": {
